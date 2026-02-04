@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman Habit Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <div id="date" class="date"></div>
+
+
+  <header class="header">
+    <h1>🔥 Habit Tracker</h1>
+    <p>Track your daily wins, Aman!</p>
+  </header>
+
+
+  <div class="profile-wrapper">
+    <img id="mainProfile" src="lufi.jpg" class="profile-img">
+    <button class="change-btn" onclick="openProfileModal()">Change</button>
+  </div>
+
+
+  <div class="modal" id="profileModal">
+    <div class="modal-content">
+      <h3>Select Profile Image</h3>
+
+      <div class="avatar-grid">
+        <img src="lufi.jpg" onclick="setProfile(this.src)">
+        <img src="bleach.jpg" onclick="setProfile(this.src)">
+        <img src="bond.jpg" onclick="setProfile(this.src)">
+        <img src="knight.jpg" onclick="setProfile(this.src)">
+        <img src="chill.jpg" onclick="setProfile(this.src)">
+      </div>
+
+      <button class="close-btn" onclick="closeProfileModal()">Close</button>
+    </div>
+  </div>
+  <div class="tracker-wrapper">
+    <div class="habit-section">
+
+      <h3>Daily Habits</h3>
+      <div id="habitList" class="habit-list"></div>
+      <div class="add-habit">
+        <input type="text" id="habitInput" placeholder="Add new habit">
+        <button onclick="addHabit()">Add</button>
+      </div>
+    </div>
+    <div class="chart-section">
+      <canvas id="habitChart"></canvas>
+    </div>
+  </div>
+
+  <div class="weekly-section">
+    <h4>Weekly Progress</h4>
+    <div class="weekly-bars" id="weeklyBars"></div>
+  </div>
+  <div class="monthly-section">
+    <h4>Monthly Track</h4>
+    <div class="month-grid" id="monthGrid"></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
